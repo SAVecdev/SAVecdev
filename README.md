@@ -45,6 +45,9 @@ Construyo aplicaciones **offline-first** para usuarios de Latinoamérica: apps F
 ---
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=SAVecdev&show_icons=true&hide_border=true&count_private=true&theme=transparent" alt="Estadísticas de GitHub" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAVecdev&layout=compact&hide_border=true&theme=transparent" alt="Lenguajes más usados" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SAVecdev&theme=default" alt="Estadísticas de GitHub" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=SAVecdev&theme=default" alt="Lenguajes con más commits" />
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com?user=SAVecdev&hide_border=true" alt="Racha de contribuciones" />
 </p>
